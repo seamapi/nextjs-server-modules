@@ -76,8 +76,6 @@
     "esbuild-plugin-environment": "0.2.4",
     "find-up": "^5.0.0",
     "load-tsconfig": "^0.2.5",
-    "recursive-copy": "^2.0.13",
-    "rmfr": "^2.0.0",
     "tsup": "^8.5.0",
     "yargs": "^17.3.1"
   },
